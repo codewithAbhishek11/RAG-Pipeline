@@ -1,0 +1,42 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.python-version
+
+# Caches
+.cache/
+
+# Models (downloaded, large)
+models/
+*.safetensors
+*.bin
+*.onnx
+*.pt
+*.gguf
+
+# Databases / vector stores
+chroma_db/
+*.sqlite
+*.sqlite3
+*.db
+*.faiss
+*.index
+
+# Credentials / certs / secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+credentials*
+secrets*
